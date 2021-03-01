@@ -18,11 +18,15 @@ Our group posits that this is not so, and in some cases, our group even believes
 
 ## The role culture plays in this controversy, and what this reveals about the social-political culture## 
 
-Different cultures shape what role and what side the public and governments take in this controversy. 
+Different cultures shape what role and what side the public and governments take in this controversy. Below, I will discuss various countries, their different cultures, and how it leads to the controversy being different in the various countries. I will be cognizant of the fact that I am merely stating and describing the controversy, and I will not judge them to be right or not, as I am obviously not from these cultures and therefore do not have the ability to do so "fairly". 💯 
 
-In countries like the US, perhaps sporting culture plays such an important role in the identity of cities, that cities even court professional sports teams at a loss. The  While every other business plays a role in the funding of their infrastructure and pays taxes too, it seems that "cities often give money to private pro-sports franchises to entice them to come, and then give them even more to stay". (Paulas, 2018) Sports teams are so important to cities, that the following piece of evidence shows how private ownership has taken advantage of cities.
+**United States of America**
 
-`"Between 1995 and 2016, one of the greatest conspiracy theories in football held that the NFL kept the colossal L.A. media market vacant so that teams could threaten to move there if their home cities refused to fund new stadiums. Purposeful or not, it worked: During that period, 22 new NFL stadiums were built using billions in public money. It’s similar to how Amazon pitted cities against one another in its search for a second headquarters home, resulting in  billion in tax breaks."`
+In the US, perhaps sporting culture plays such an important role in the identity of cities, that cities even court professional sports teams at a loss. While every other business plays a role in the funding of their infrastructure and pays taxes too, it seems that "cities often give money to private pro-sports franchises to entice them to come, and then give them even more to stay". (Paulas, 2018) Sports teams are so important to cities, that the following piece of evidence shows how private ownership has taken advantage of cities. This definitely is a result US culture - having a sports team in a city is a sign of pride, and officials will almost do anything to court the private owners to stay/move to their city. 
+
+`"Between 1995 and 2016, one of the greatest conspiracy theories in football held that the NFL kept the colossal L.A. media market vacant so that teams could threaten to move there if their home cities refused to fund new stadiums. Purposeful or not, it worked: During that period, 22 new NFL stadiums were built using billions in public money. It’s similar to how Amazon pitted cities against one another in its search for a second headquarters home, resulting in billions in tax breaks."`
+
+What does this show about the US social-political culture? Perhaps it reveals how powerful citizens/private entities are in the US - to be able to influence city planning and funding to such an extent, where politicians are begging/trying to entice these private owners to move to their cities by basically giving them millions/billions is something quite unique to the US.
 
 
 
