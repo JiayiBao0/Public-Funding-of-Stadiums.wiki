@@ -1,4 +1,4 @@
-#The Role Of Public Funding in Stadiums And Their Impact On Cities# 
+# # The Role Of Public Funding in Stadiums And Their Impact On Cities # # 
 
 
 ## The Sports Controversy that our project is focusing on ## 
