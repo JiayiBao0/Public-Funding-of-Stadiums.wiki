@@ -22,21 +22,22 @@ Different cultures shape what role and what side the public and governments take
 
 **United States of America**
 
-In the US, perhaps sporting culture plays such an important role in the identity of cities, that cities even court professional sports teams at a loss. While every other business plays a role in the funding of their infrastructure and pays taxes too, it seems that "cities often give money to private pro-sports franchises to entice them to come, and then give them even more to stay". (Paulas, 2018) Sports teams are so important to cities, that the following piece of evidence shows how private ownership has taken advantage of cities. This definitely is a result US culture - having a sports team in a city is a sign of pride, and officials will almost do anything to court the private owners to stay/move to their city. 
+In the US, perhaps sporting culture plays such an important role in the identity of cities, that cities even court professional sports teams at a loss. While every other business plays a role in the funding of their infrastructure and pays taxes too, it seems that "cities often give money to private pro-sports franchises to entice them to come, and then give them even more to stay". (Paulas, 2018) Sports teams are so important to cities, that the following piece of evidence shows how private ownership has taken advantage of cities. This definitely is a result US culture - having a sports team in a city is a sign of pride, and officials will almost do anything to court the private owners to stay/move to their city. The following paragraph also demonstrates what happened between Indianapolis and the NBA's Indiana Pacers, which illustrates the situation clearly. 
 
-`"Between 1995 and 2016, one of the greatest conspiracy theories in football held that the NFL kept the colossal L.A. media market vacant so that teams could threaten to move there if their home cities refused to fund new stadiums. Purposeful or not, it worked: During that period, 22 new NFL stadiums were built using billions in public money. It’s similar to how Amazon pitted cities against one another in its search for a second headquarters home, resulting in billions in tax breaks."`
+`"This is merely the latest in a series of grifts by Simon of Indiana taxpayers. In 1999, Simon received $79 million in public money and an additional $112 million in hidden subsidies such as property tax breaks to go toward the new $200 million arena that would become Bankers Life. In other words, Indiana effectively fronted $191 million of the $200 million needed to build the arena, or 96 percent of the cost. Then, in 2010, Simon, hardly halfway through his 20-year lease, received another $33.5 million in public money to keep the team in Indy. This public money aimed to assuage the grumblings of Simon about the costs of playing in Indianapolis and his threats to move the team elsewhere. Of course, this was not based in any sense of reality, as what was then known as Conseco Fieldhouse was a mere 11 years old and the Pacers pay $1 a year in rent to play at the Fieldhouse. Put simply, it was legalized extortion. It was Simon holding  a gun up to the Indianapolis City-County Council's head, and the Council caved.This is merely the latest in a series of grifts by Simon of Indiana taxpayers. In 1999, Simon received $79 million in public money and an additional $112 million in hidden subsidies such as property tax breaks to go toward the new $200 million arena that would become Bankers Life. In other words, Indiana effectively fronted $191 million of the $200 million needed to build the arena, or 96 percent of the cost. Then, in 2010, Simon, hardly halfway through his 20-year lease, received another $33.5 million in public money to keep the team in Indy. This public money aimed to assuage the grumblings of Simon about the costs of playing in Indianapolis and his threats to move the team elsewhere. Of course, this was not based in any sense of reality, as what was then known as Conseco Fieldhouse was a mere 11 years old and the Pacers pay $1 a year in rent to play at the Fieldhouse. Put simply, it was legalized extortion. It was Simon holding a gun up to the Indianapolis City-County Council's head, and the Council caved. (A.J. Manuzzi, 2019)"`
+
+Therefore, controversy erupts when it is shown that the stadiums don't have much positive economic impact to the city as it was believed they did. The following quote shows evidence of the claim. 
+
+`as 83 percent of economists agree that "[p}roviding state and local subsidies to build stadiums for professional sports teams is likely to cost the relevant taxpayers more than any local economic benefits that are generated." While construction jobs may be created, they may not go to local workers (as was the case in Detroit) and those jobs may not have protections and benefits for those workers. Most notably, at the end of the day, construction jobs are temporary and will not exist once the stadiums built`
+
+
 
 What does this show about the US social-political culture? Perhaps it reveals how powerful citizens/private entities are in the US - to be able to influence city planning and funding to such an extent, where politicians are begging/trying to entice these private owners to move to their cities by basically giving them millions/billions is something quite unique to the US.
 
 
+** China **
 
-
-
-
-
-
-
-Paulas, R. (2018, November 21). The Atlantic. Retrieved March 1, 2021, from The Atlantic website: https://www.theatlantic.com/technology/archive/2018/11/sports-stadiums-can-be-bad-cities/576334/
+China's controversy on public funding in stadiums and 
 
 ‌
 
