@@ -16,7 +16,7 @@ Our group posits that this is not so, and in some cases, our group even believes
 ![ann arbor](https://www.google.com/url?sa=i&url=https%3A%2F%2Fmgoblue.com%2Fnews%2F2015%2F8%2F7%2Fu_m_announces_new_seating_capacity_for_michigan_stadium.aspx&psig=AOvVaw2Oz9s_41_vxGw7-0ihoEAW&ust=1614703620317000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCPjR0u_Fj-8CFQAAAAAdAAAAABAN)
 
 
-## The role culture plays in this controversy, and what this reveals about the social-political culture## 
+## The role culture plays in this controversy, and what this reveals about the social-political culture 
 
 Different cultures shape what role and what side the public and governments take in this controversy. Below, I will discuss various countries, their different cultures, and how it leads to the controversy being different in the various countries. I will be cognizant of the fact that I am merely stating and describing the controversy, and I will not judge them to be right or not, as I am obviously not from these cultures and therefore do not have the ability to do so "fairly". 💯 
 
