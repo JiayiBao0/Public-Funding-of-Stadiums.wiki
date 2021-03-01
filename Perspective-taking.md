@@ -1,4 +1,4 @@
-``````````**Perspective-taking**``````````
+**Perspective-taking**
 
 Perspective A-residents displaced: 
 Mega-events, like the World Cup and the Olympics, always require construction for new stadiums. As a direct result, residents who were living in the place for the future stadium were displaced by governments' instructions. In addition to unreasonable requests for residents, demolition of affordable dwellings is another burden for governments and tax-payers to bear.
