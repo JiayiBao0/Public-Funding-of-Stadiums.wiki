@@ -4,7 +4,7 @@
 
 ## The Sports Controversy that our project is focusing on ##
 
-Stadiums, one of the great wonders of modern architecture. Old Trafford in England, nicknamed the "Theatre of Dreams", is home to Manchester United, and has seen joys, tragedies, and sporting moments that will live in human history forever. San Siro in Milan, Michigan Stadium in Ann Arbor, the Bird's Nest in Beijing and the Macarena in Rio, are all amazing stadiums that have held host to events that have shaped human sporting history and captured the emotions of people all around the globe. However, what is interesting to note is that most of these stadiums have been publicly funded. If so, are the impacts of the stadiums to the cities and people that surround them all positive?
+Stadiums, one of the great wonders of modern architecture. Old Trafford in England, nicknamed the "Theatre of Dreams", is home to Manchester United, and has seen joys, tragedies, and sporting moments that will live in human history forever. San Siro in Milan, Michigan Stadium in Ann Arbor, the Bird's Nest in Beijing and the Macarena in Rio, are all amazing stadiums that have held host to events that have shaped human sporting history and captured the emotions of people all around the globe. However, what is interesting to note is that most of these stadiums have been publicly funded. If so, are the impacts of the stadiums on the cities and people that surround them all positive?
 
 Our group posits that this is not so, and in some cases, our group even believes that in certain cases, the cities and residents were better off with the stadiums not being built. As one of the huge sports fans in the group, it pains me to say so, but our group will break down and analyze different viewpoints and perspectives in this controversy, and show how different cultures and countries are in different situations when it comes to this. 
 
@@ -28,8 +28,9 @@ In the US, perhaps sporting culture plays such an important role in the identity
 
 Therefore, controversy erupts when it is shown that the stadiums don't have much positive economic impact to the city as it was believed they did. The following quote shows evidence of the claim. 
 
-`as 83 percent of economists agree that "[p}roviding state and local subsidies to build stadiums for professional sports teams is likely to cost the relevant taxpayers more than any local economic benefits that are generated." While construction jobs may be created, they may not go to local workers (as was the case in Detroit) and those jobs may not have protections and benefits for those workers. Most notably, at the end of the day, construction jobs are temporary and will not exist once the stadiums built`
+`as 83 percent of economists agree that "[p}roviding state and local subsidies to build stadiums for professional sports teams is likely to cost the relevant taxpayers more than any local economic benefits that are generated." While construction jobs may be created, they may not go to local workers (as was the case in Detroit) and those jobs may not have protections and benefits for those workers. Most notably, at the end of the day, construction jobs are temporary and will not exist once the stadiums built (A.J. Manuzzi, 2019)`
 
+Furthermore, the huge amounts of money that went into funding these stadiums are deemed by certain parties to be better spent fixing public infrastructure. 
 
 
 What does this show about the US social-political culture? Perhaps it reveals how powerful citizens/private entities are in the US - to be able to influence city planning and funding to such an extent, where politicians are begging/trying to entice these private owners to move to their cities by basically giving them millions/billions is something quite unique to the US.
