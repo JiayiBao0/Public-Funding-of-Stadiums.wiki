@@ -7,7 +7,7 @@ Fu Hao Wei - [Flagrant Foul: How Cities Subsidize Stadiums and Why They Shouldn'
 Yuxuan He - [Stadium postmortem: How a wealthy NFL owner got millions from taxpayers](https://www.minnpost.com/community-voices/2012/06/stadium-postmortem-how-wealthy-nfl-owner-got-millions-taxpayers/)\
 Peter Jeon was not assigned an article at this time, but he did a lot later on.
 # Meeting 2
-2/16/2021
+2/16/2021\
 We established a WeChat group with four of us and had Fu Hao Wei to deliver messages from the WeChat group to Peter in Korea.\
 Each of us has read one article from the list on canvas before the meeting and has taken notes while reading.\
 During the meeting, we exchange ideas we got from those readings and agreed that publicly funded stadiums are not creating economic values for the society but enlarging the inequality between low-income individuals and rich sports fans. Finally, we put those notes into a doc. This meeting lasted for about 30 minutes.
@@ -30,3 +30,7 @@ Peter Jeon - elaborate the third page "Storytelling" based on discussions during
 Jiayi Bao - work on the fourth page "Collaboration" based on our meeting records\
 Tengjing Wang - elaborate the group charter based on disccussions of today's meeting\
 This meeting lasted about 1 hour, since we had a long discussion over the story.
+# Meeting 5
+3/1/2021\
+It's the final meeting before the submission of Staging Post #1.\
+All of us discussed about and worked on the elevator pitch and checked the others' work.
