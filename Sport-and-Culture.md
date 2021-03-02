@@ -24,7 +24,8 @@ Our group posits that this is not so, and in some cases, our group even believes
 
 Different cultures shape what role and what side the public and governments take in this controversy. Below, I will discuss various countries, their different cultures, and how it leads to the controversy being different in the various countries. I will be cognizant of the fact that I am merely stating and describing the controversy, and I will not judge them to be right or not, as I am obviously not from these cultures and therefore do not have the ability to do so "fairly". 💯 
 
-<br> 
+<be> 
+
 **United States of America**
 
 In the US, perhaps sporting culture plays such an important role in the identity of cities, that cities even court professional sports teams at a loss. While every other business plays a role in the funding of their infrastructure and pays taxes too, it seems that "cities often give money to private pro-sports franchises to entice them to come, and then give them even more to stay". (Paulas, 2018) Sports teams are so important to cities, that the following piece of evidence shows how private ownership has taken advantage of cities. This definitely is a result US culture - having a sports team in a city is a sign of pride, and officials will almost do anything to court the private owners to stay/move to their city. The following paragraph also demonstrates what happened between Indianapolis and the NBA's Indiana Pacers, which illustrates the situation clearly. 
@@ -40,6 +41,7 @@ The public funding of stadiums in the US has therefore been criticized as econom
 What does this show about the US social-political culture? Perhaps it reveals how powerful citizens/private entities are in the US - to be able to influence city planning and funding to such an extent, where politicians are begging/trying to entice these private owners to move to their cities by basically giving them millions/billions is something quite unique to the US.
 
 <br> 
+
 ** China **
 
 China's approach to public funding in stadiums is different - rather than a clash between public owners and government officials, Chinese official earmarks public funds for the building of stadiums - even in countries other than its own. Called Stadium Diplomacy, China has given aid to African countries since 1956, and build multiple stadiums all over the continent, from Benguela in Angola, or Maputo in Mozambique. In fact, "Though China is not present at the deliberations, its influence is palpable. The last three hosts of the African Cup—Angola, Equatorial Guinea, and Gabon—all received stadium projects along with their nominations as host"(“China’s Stadium Diplomacy – World Policy,” 2012). Many African countries are catching on to the benefits of Chinese friendship, and have refused to recognize Taiwan. 
