@@ -1,3 +1,5 @@
+# Team Charter
+[Our Team Charter](https://docs.google.com/document/d/1sBfCRxuKuIBysGvkrpKWjANOwWKzllKXRhFAN53r1iw/edit#)
 # Meeting 1
 2/11/2021 Class\
 Each of us was assigned an article to read on canvas.\
