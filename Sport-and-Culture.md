@@ -52,11 +52,13 @@ These efforts serve to cultivate soft power in China's dealings with developing 
 
 `China is admired for its engineering expertise and efficient building practices, but when its projects come at the expense of local employment and it fails to train local workers, the relationship with the host country often sours. Typically, Chinese companies prefer the cheaper and less time-consuming route of simply importing skilled labor from their own country. (“China’s Stadium Diplomacy – World Policy,” 2012)`
 
+However, it is also argued that `although problems occur in China-aided constructions, such as school and hospital buildings being empty and industrial projects being mismanaged (Brautigam, 2008), most of the exported buildings have substantially improved the living conditions of local communities (Ding and Xue, 2015). Most stadiums were efficiently constructed, maintained, and used for crucial sports and national events, and sometimes, they even provide employment and economic development opportunities (Brautigam, 2008, Gu, 1983). Compared with other aid projects, stadiums are used more sustainably, last longer, and are more successful; they are beneficial to ruling elites and ordinary people (Taylor, 2009) and offer an alternative approach for improving social equality, political emancipation, and citizens’ quality of life. (Chang, W., 2019) `
+
 <br> 
 
 **Brazil**
 
-
+To host the 
 
 
 ‌
