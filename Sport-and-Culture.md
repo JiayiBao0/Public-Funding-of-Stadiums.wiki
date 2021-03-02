@@ -45,7 +45,7 @@ What does this show about the US social-political culture? Perhaps it reveals ho
 
 **China**
 
-China's approach to public funding in stadiums is different - rather than a clash between public owners and government officials, Chinese official earmarks public funds for the building of stadiums - even in countries other than its own.
+China's approach to public funding in stadiums is different - rather than a clash between public owners and government officials, Chinese official earmarks public funds for the building of stadiums - even in countries other than its own, making the conflict political. 
 
 Called Stadium Diplomacy, China has given aid to African countries since 1956, and build multiple stadiums all over the continent, from Benguela in Angola, or Maputo in Mozambique. In fact, "Though China is not present at the deliberations, its influence is palpable. The last three hosts of the African Cup—Angola, Equatorial Guinea, and Gabon—all received stadium projects along with their nominations as host"(“China’s Stadium Diplomacy – World Policy,” 2012). Many African countries are catching on to the benefits of Chinese friendship, and have refused to recognize Taiwan. 
 
@@ -62,7 +62,21 @@ Hence, it shows that the socio-political culture of China differs greatly from t
 <br> 
 
 
-## Our teams conclusions, and the major viewpoints of stakeholders in the controvesy
+## Our team's conclusions, and the major viewpoints of stakeholders in the controversy
+
+Our team decided to focus on the controversy ongoing in one specific country, as trying to tell an interactive and personal story over such different cultures and countries was not going to be easy. Hence, we came to the conclusion that we would focus on what was happening in the US in regards to this controversy, as we all have stronger and more personal viewpoints, and this would enable us to tell a better and more compelling story.
+
+Hence, our major viewpoints of stakeholders are:
+
+1) Private Ownership of Sports Teams: Looking for profit for their teams, tax breaks, and maximizing their personal benefit.
+
+2) Sports Fans: Passionate fans who care and love about the sport so much that they don't really care/consider the economic impact of wooing these teams and building these stadiums.
+
+3) Low-income segment of residents: Affected heavily by the shift in public funding to stadiums, less social welfare, struggling with poor public transport and amenities. 
+
+4) Government officials: Trying to balance the needs of sports fans and having a professional sports team in their state, analyzing if public funding for stadiums was a truly positive economic activity, trying to balance their budget, and lastly we could show some of the politicians who received personal benefits from allocating public funding to the stadiums.
+
+The next pages will describe the eventual perspective our team decides to take. 
 
 
 ‌
