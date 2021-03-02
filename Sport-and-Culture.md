@@ -44,7 +44,9 @@ What does this show about the US social-political culture? Perhaps it reveals ho
 
 **China**
 
-China's approach to public funding in stadiums is different - rather than a clash between public owners and government officials, Chinese official earmarks public funds for the building of stadiums - even in countries other than its own. Called Stadium Diplomacy, China has given aid to African countries since 1956, and build multiple stadiums all over the continent, from Benguela in Angola, or Maputo in Mozambique. In fact, "Though China is not present at the deliberations, its influence is palpable. The last three hosts of the African Cup—Angola, Equatorial Guinea, and Gabon—all received stadium projects along with their nominations as host"(“China’s Stadium Diplomacy – World Policy,” 2012). Many African countries are catching on to the benefits of Chinese friendship, and have refused to recognize Taiwan. 
+China's approach to public funding in stadiums is different - rather than a clash between public owners and government officials, Chinese official earmarks public funds for the building of stadiums - even in countries other than its own.
+
+Called Stadium Diplomacy, China has given aid to African countries since 1956, and build multiple stadiums all over the continent, from Benguela in Angola, or Maputo in Mozambique. In fact, "Though China is not present at the deliberations, its influence is palpable. The last three hosts of the African Cup—Angola, Equatorial Guinea, and Gabon—all received stadium projects along with their nominations as host"(“China’s Stadium Diplomacy – World Policy,” 2012). Many African countries are catching on to the benefits of Chinese friendship, and have refused to recognize Taiwan. 
 
 These efforts serve to cultivate soft power in China's dealings with developing nations, and in the short term, developing nations enhance their trade opportunities, win infrastructure projects that are either free or heavily subsidized, and receive transparent and favorable loan conditions. However, China has been criticized for ignoring local development, and not ensuring sustainable development of the local population.
 
@@ -54,11 +56,11 @@ These efforts serve to cultivate soft power in China's dealings with developing 
 
 However, it is also argued that `although problems occur in China-aided constructions, such as school and hospital buildings being empty and industrial projects being mismanaged (Brautigam, 2008), most of the exported buildings have substantially improved the living conditions of local communities (Ding and Xue, 2015). Most stadiums were efficiently constructed, maintained, and used for crucial sports and national events, and sometimes, they even provide employment and economic development opportunities (Brautigam, 2008, Gu, 1983). Compared with other aid projects, stadiums are used more sustainably, last longer, and are more successful; they are beneficial to ruling elites and ordinary people (Taylor, 2009) and offer an alternative approach for improving social equality, political emancipation, and citizens’ quality of life. (Chang, W., 2019) `
 
+Hence, it shows that the socio-political culture of China differs greatly from the US. Firstly, professional sports don't seem to be that ingrained in the culture of Chinese people, and it isn't a matter of state or national identity for them. Next, rather than a conflict between private ownership and government officials, we see that private entities have a lot less power and leeway, and public funding seems to be allocated strictly to projects that government officials believe will give returns on investments. This controversy could be a foil used to examine the difference between Chinese and American social-political culture. 
+
 <br> 
 
-**Brazil**
 
-To host the 
 
 
 ‌
