@@ -42,7 +42,7 @@ What does this show about the US social-political culture? Perhaps it reveals ho
 
 <br> 
 
-** China **
+**China**
 
 China's approach to public funding in stadiums is different - rather than a clash between public owners and government officials, Chinese official earmarks public funds for the building of stadiums - even in countries other than its own. Called Stadium Diplomacy, China has given aid to African countries since 1956, and build multiple stadiums all over the continent, from Benguela in Angola, or Maputo in Mozambique. In fact, "Though China is not present at the deliberations, its influence is palpable. The last three hosts of the African Cup—Angola, Equatorial Guinea, and Gabon—all received stadium projects along with their nominations as host"(“China’s Stadium Diplomacy – World Policy,” 2012). Many African countries are catching on to the benefits of Chinese friendship, and have refused to recognize Taiwan. 
 
@@ -54,7 +54,7 @@ These efforts serve to cultivate soft power in China's dealings with developing 
 
 <br> 
 
-** Brazil **
+**Brazil**
 
 
 
