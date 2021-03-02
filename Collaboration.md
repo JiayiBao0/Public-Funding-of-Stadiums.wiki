@@ -1,6 +1,6 @@
 # Meeting 1
 2/11/2021
-Each of us was assigned an artile listed on canvas.
+Each of us was assigned an artile listed on canvas.\\
 Jiayi Bao - [Publicly subsidized sports events and stadiums: Have economists done justice to the impact on inequality? (via CMU Library)](https://search-proquest-com.cmu.idm.oclc.org/docview/1823185880?accountid=9902&pq-origsite=primo)
 Tengjing Wang - [The Economics of Sports Stadiums: Does public financing of sports stadiums create local economic growth, or just help billionaires improve their profit margin?](https://econreview.berkeley.edu/the-economics-of-sports-stadiums-does-public-financing-of-sports-stadiums-create-local-economic-growth-or-just-help-billionaires-improve-their-profit-margin/)
 Fu Hao Wei - [Flagrant Foul: How Cities Subsidize Stadiums and Why They Shouldn't](https://www.americanagora.org/single-post/2019/05/27/flagrant-foul-how-cities-subsidize-stadiums-and-why-they-shouldnt)
