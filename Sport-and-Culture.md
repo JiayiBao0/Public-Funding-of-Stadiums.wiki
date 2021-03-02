@@ -62,7 +62,7 @@ Hence, it shows that the socio-political culture of China differs greatly from t
 <br> 
 
 
-###Our teams conclusions, and the major viewpoints of stakeholders in the controvesy### 
+## Our teams conclusions, and the major viewpoints of stakeholders in the controvesy
 
 
 ‌
