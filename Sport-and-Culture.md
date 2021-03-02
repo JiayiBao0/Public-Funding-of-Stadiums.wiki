@@ -14,11 +14,11 @@ Our group posits that this is not so, and our group even believes that in certai
 
 
 
-![bird's nest](https://www.tekla.com/sites/default/files/styles/large/public/International/References/beijing_national_stadium_fixed_cmyk.jpg?itok=g7XS1_bv)
+![bird's nest](https://www.tekla.com/sites/default/files/styles/large/public/International/References/beijing_national_stadium_fixed_cmyk.jpg?itok=g7XS1_bv)<br>
 Taken From: https://www.tekla.com/sites/default/files/styles/large/public/International/References/beijing_national_stadium_fixed_cmyk.jpg?itok=g7XS1_bv
 
 ![ann arbor](https://mgoblue.com/images/2015/8/7/11236115.jpeg)
-Taken From: https://mgoblue.com/images/2015/8/7/11236115.jpeg
+<br>Taken From: https://mgoblue.com/images/2015/8/7/11236115.jpeg
 
 <br> <br> <br> 
 ## The role culture plays in this controversy, and what this reveals about the social-political culture 
@@ -35,7 +35,7 @@ In the US, perhaps sporting culture plays such an important role in the identity
 `"This is merely the latest in a series of grifts by Simon of Indiana taxpayers. In 1999, Simon received $79 million in public money and an additional $112 million in hidden subsidies such as property tax breaks to go toward the new $200 million arena that would become Bankers Life. In other words, Indiana effectively fronted $191 million of the $200 million needed to build the arena, or 96 percent of the cost. Then, in 2010, Simon, hardly halfway through his 20-year lease, received another $33.5 million in public money to keep the team in Indy. This public money aimed to assuage the grumblings of Simon about the costs of playing in Indianapolis and his threats to move the team elsewhere. Of course, this was not based in any sense of reality, as what was then known as Conseco Fieldhouse was a mere 11 years old and the Pacers pay $1 a year in rent to play at the Fieldhouse. Put simply, it was legalized extortion. It was Simon holding a gun up to the Indianapolis City-County Council's head, and the Council caved. This is merely the latest in a series of grifts by Simon of Indiana taxpayers. In 1999, Simon received $79 million in public money and an additional $112 million in hidden subsidies such as property tax breaks to go toward the new $200 million arena that would become Bankers Life. In other words, Indiana effectively fronted $191 million of the $200 million needed to build the arena, or 96 percent of the cost. Then, in 2010, Simon, hardly halfway through his 20-year lease, received another $33.5 million in public money to keep the team in Indy. This public money aimed to assuage the grumblings of Simon about the costs of playing in Indianapolis and his threats to move the team elsewhere. Of course, this was not based in any sense of reality, as what was then known as Conseco Fieldhouse was a mere 11 years old and the Pacers pay $1 a year in rent to play at the Fieldhouse. Put simply, it was legalized extortion. It was Simon holding a gun up to the Indianapolis City-County Council's head, and the Council caved. (A.J. Manuzzi, 2019)"`
 
 ![indiana](https://storage.googleapis.com/afs-prod/media/media:28c03cb6695a4e779d8a59f6d8101e8c/800.jpeg)
-Taken From: https://storage.googleapis.com/afs-prod/media/media:28c03cb6695a4e779d8a59f6d8101e8c/800.jpeg
+<br>Taken From: https://storage.googleapis.com/afs-prod/media/media:28c03cb6695a4e779d8a59f6d8101e8c/800.jpeg
 
 Therefore, controversy erupts when it is shown that the stadiums don't have much positive economic impact to the city as it was believed they did. The following quote shows evidence of the claim. 
 
@@ -54,7 +54,7 @@ China's approach to public funding in stadiums is different - rather than a clas
 Called Stadium Diplomacy, China has given aid to African countries since 1956, and build multiple stadiums all over the continent, from Benguela in Angola, or Maputo in Mozambique. In fact, "Though China is not present at the deliberations, its influence is palpable. The last three hosts of the African Cup—Angola, Equatorial Guinea, and Gabon—all received stadium projects along with their nominations as host"(“China’s Stadium Diplomacy – World Policy,” 2012). Many African countries are catching on to the benefits of Chinese friendship, and have refused to recognize Taiwan. 
 
 ![benguela](http://stadiumdb.com/pictures/stadiums/ang/estadio_nacional_de_ombaka/estadio_nacional_de_ombaka03.jpg)
-Taken From: http://stadiumdb.com/pictures/stadiums/ang/estadio_nacional_de_ombaka/estadio_nacional_de_ombaka03.jpg
+<br>Taken From: http://stadiumdb.com/pictures/stadiums/ang/estadio_nacional_de_ombaka/estadio_nacional_de_ombaka03.jpg
 
 These efforts serve to cultivate soft power in China's dealings with developing nations, and in the short term, developing nations enhance their trade opportunities, win infrastructure projects that are either free or heavily subsidized, and receive transparent and favorable loan conditions. However, China has been criticized for ignoring local development, and not ensuring sustainable development of the local population.
 
