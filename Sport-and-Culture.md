@@ -21,7 +21,7 @@ Our group posits that this is not so, and in some cases, our group even believes
 <br> <br> <br> 
 ## The role culture plays in this controversy, and what this reveals about the social-political culture 
 
-Different cultures shape what role and what side the public and governments take in this controversy. Below, I will discuss various countries, their different cultures, and how it leads to the controversy being different in the various countries. I will be cognizant of the fact that I am merely stating and describing the controversy, and I will not judge them to be right or not, as I am obviously not from these cultures and therefore do not have the ability to do so "fairly". 💯 
+Different cultures shape what role and what side the public and governments take in this controversy. Below, I will discuss various countries, their different cultures, and how it leads to the controversy being different in the various countries. I will be cognizant of the fact that I am merely stating and describing the controversy, and I will not judge them to be right or not, as I am not from these cultures and therefore do not have the ability to do so "fairly". 
 
 <br>
 <br> 
