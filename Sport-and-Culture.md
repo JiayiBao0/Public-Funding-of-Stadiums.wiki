@@ -1,7 +1,6 @@
 # The Role Of Public Funding in Stadiums And Their Impact On Cities   
 
 <br>
-<br> 
 
 
 
