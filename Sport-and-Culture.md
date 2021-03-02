@@ -1,8 +1,14 @@
 # The Role Of Public Funding in Stadiums And Their Impact On Cities   
 
+<br>
+<br> 
+
 
 
 ## The Sports Controversy that our project is focusing on    
+
+<br> 
+<br> 
 
 Stadiums, one of the great wonders of modern architecture. Old Trafford in England, nicknamed the "Theatre of Dreams", is home to Manchester United, and has seen joys, tragedies, and sporting moments that will live in human history forever. San Siro in Milan, Michigan Stadium in Ann Arbor, the Bird's Nest in Beijing and the Macarena in Rio, are all amazing stadiums that have held host to events that have shaped human sporting history and captured the emotions of people all around the globe. However, what is interesting to note is that most of these stadiums have been publicly funded. If so, are the impacts of the stadiums on the cities and people that surround them all positive?
 
@@ -15,7 +21,7 @@ Our group posits that this is not so, and in some cases, our group even believes
 
 ![ann arbor](https://www.google.com/url?sa=i&url=https%3A%2F%2Fmgoblue.com%2Fnews%2F2015%2F8%2F7%2Fu_m_announces_new_seating_capacity_for_michigan_stadium.aspx&psig=AOvVaw2Oz9s_41_vxGw7-0ihoEAW&ust=1614703620317000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCPjR0u_Fj-8CFQAAAAAdAAAAABAN)
 
-
+<br> <br> <br> 
 ## The role culture plays in this controversy, and what this reveals about the social-political culture 
 
 Different cultures shape what role and what side the public and governments take in this controversy. Below, I will discuss various countries, their different cultures, and how it leads to the controversy being different in the various countries. I will be cognizant of the fact that I am merely stating and describing the controversy, and I will not judge them to be right or not, as I am obviously not from these cultures and therefore do not have the ability to do so "fairly". 💯 
