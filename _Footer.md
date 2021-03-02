@@ -8,6 +8,8 @@ Marty, S. J. (2015, September 30). Stadium postmortem: How a wealthy NFL owner g
 
 Paulas, R. (2018, November 21). The Atlantic. Retrieved March 1, 2021, from The Atlantic website: https://www.theatlantic.com/technology/archive/2018/11/sports-stadiums-can-be-bad-cities/576334/
 
-China’s Stadium Diplomacy – World Policy. (2012, June 6). Retrieved March 2, 2021, from Worldpolicy.org website: http://worldpolicy.org/2012/06/06/chinas-stadium-diplomacy <br>
+China’s Stadium Diplomacy – World Policy. (2012, June 6). Retrieved March 2, 2021, from Worldpolicy.org website: http://worldpolicy.org/2012/06/06/chinas-stadium-diplomacy <br><br>
 ‌ 
 Chang, W., & Xue, C. Q. L. (2019). Towards international: China-aided stadiums in the developing world. Frontiers of Architectural Research, 8(4), 604–619. https://doi.org/10.1016/j.foar.2019.05.007
+
+
