@@ -24,7 +24,7 @@ This meeting lasted about 30 minutes.
 Everyone has done their own work, and Peter provided a great sketch of the overall story. We discussed a lot about the story and ended up trying to incorporate the government's perspective into the story.\
 We spent rest of our time to make the final draft of our group charter.\
 Before next meeting on Monday, 1/3/2021, divison of tasks to do is below:\
-Fu Hao Wei - elaborate the first page "Sport and Culture", add smoe pictures to it, and transfer the information needed from Google doc to Github
+Fu Hao Wei - elaborate the first page "Sport and Culture", add some pictures to it, and transfer the information needed from Google doc to Github
 Yuxuan He - elaborate the second page "Perspective-taking", organize different perspectives in a neat way, add a new perspective from governments, and transfer the information needed from Google doc to Github\
 Peter Jeon - elaborate the third page "Storytelling" based on discussions during the meeting, and transfer the information needed from Google doc to Github\
 Jiayi Bao - work on the fourth page "Collaboration" based on our meeting records\
