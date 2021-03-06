@@ -36,3 +36,17 @@ This meeting lasted about 1 hour and 30 minutes, making it quite fruitful and en
 3/1/2021\
 It's the final meeting before the submission of Staging Post #1.\
 We worked together on the elevator pitch since we all had a better understanding of the background of the project, and gave feedback and comments about each other's work.
+# Meeting 6
+3/4/2021
+### Staging Post #1 De-Brief:
+Come to meetings on time please, if any difficulties please mention in the group;\
+Start earlier on our work;\
+Stick to our team charter;\
+Do more peer review;\
+Divide our work to focus on our strengths and fairness;\
+Organise meetings more frequently.
+### To do:
+Everyone is going to find a way to tell the story.\
+Try to make it detailed. \
+Have it written down. \
+Bring it to our next meeting on March 15 (4pm China Standard Time, 5pm Korean Standard Time).
