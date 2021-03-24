@@ -1,5 +1,6 @@
 # Team Charter
 [Our Team Charter](https://docs.google.com/document/d/1sBfCRxuKuIBysGvkrpKWjANOwWKzllKXRhFAN53r1iw/edit#)
+Our Team Charter wasn't the best in staging post 1, but has been reflected to update how we now know the importance of teamwork and collaboration in this course. 
 # Meeting 1
 2/11/2021 Class\
 Each of us was assigned an article to read on canvas.\
