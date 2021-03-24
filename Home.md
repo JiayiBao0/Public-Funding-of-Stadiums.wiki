@@ -5,4 +5,9 @@ Group Members:
 `Bao Jia Yi`
 `Wang Teng Jing`
 `Peter Jeon`
-`He Yu Xuan`
+`He Yu Xuan` <br/>
+
+## Pages created during Staging Post 1
+1) Teamwork
+2) Perpectives
+3) 
