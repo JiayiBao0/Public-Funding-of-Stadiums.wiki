@@ -12,4 +12,13 @@ China’s Stadium Diplomacy – World Policy. (2012, June 6). Retrieved March 2,
 ‌ 
 Chang, W., & Xue, C. Q. L. (2019). Towards international: China-aided stadiums in the developing world. Frontiers of Architectural Research, 8(4), 604–619. https://doi.org/10.1016/j.foar.2019.05.007
 
+Experiments with Google. (2021). Web VR Experiments | Experiments with Google. Withgoogle.com. https://experiments.withgoogle.com/collection/webvr
+
+VR/AR devices average session time U.S. 2018 | Statista. (2018). Statista; Statista. https://www.statista.com/statistics/831819/us-virtual-augmented-reality-device-average-session-time/
+
+‌
+
+‌
+
+‌
 
