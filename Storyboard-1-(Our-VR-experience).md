@@ -19,6 +19,8 @@ Based on the average session time of 38 minutes of a VR user in the US, and a sh
 ## The actual story(Storyboard)
 
 
+[Storyboard document](https://docs.google.com/document/d/18BOD0ABg4AK-_YyuKGnyj6F8owKb3FK8xK7xl-0hp6A/edit?usp=sharing)
+
 
 
 
