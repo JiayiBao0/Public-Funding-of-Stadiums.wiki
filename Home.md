@@ -11,3 +11,10 @@ Group Members:
 1) Teamwork
 2) Perspective taking
 3) Sports and Culture
+4) Story Telling
+
+## Pages created/edited during Staging Post 2
+1) Teamwork/Feedback Management
+2) Storyboard 1
+3) Storyboard 2
+4) Competitive Audit
