@@ -9,5 +9,5 @@ Group Members:
 
 ## Pages created during Staging Post 1
 1) Teamwork
-2) Perpectives
-3) 
+2) Perspective taking
+3) Sports and Culture
