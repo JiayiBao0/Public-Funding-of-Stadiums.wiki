@@ -6,6 +6,12 @@ WebVR is this standard being developed by Google that allows for VR experiences 
 
 Hence, what the audience would need for our experience would simply be a VR headset, a web browser, and the clicking functionality found on most headsets. 
 
+## Design Principles of Virtual Reality we considered
+
+1) Comfort of our user - we made sure that our experience didn't require huge turns of the head, and will make sure not to include sudden acceleration/flashes in the different scenes of our VR experiences. We will also make sure to keep a high frame rate to avoid staggering images that might cause motion sickness for our readers. Lastly, we will make sure that the elements we designed would be about 2-10m away from the viewer as that has been researched to be the most comfortable distance for users. 
+
+2) Interaction - we decided to enable interaction by a pointer that our user controls with his/her head, and a touchpad to initiate clicks. Visual/audio cues will be further elaborated within our storyboard
+
 ## Length of our story 
 
 Based on the average session time of 38 minutes of a VR user in the US, and a shorter 24.5 minutes for the Google Cardboard, one of the most accessible headsets around, we believe we should limit our experience to 15 minutes at the most for more effective storytelling.
