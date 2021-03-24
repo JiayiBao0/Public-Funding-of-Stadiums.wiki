@@ -16,6 +16,10 @@ Experiments with Google. (2021). Web VR Experiments | Experiments with Google. W
 
 VR/AR devices average session time U.S. 2018 | Statista. (2018). Statista; Statista. https://www.statista.com/statistics/831819/us-virtual-augmented-reality-device-average-session-time/
 
+MasterAdminStrate. (2017, May 9). Strate Design School in Paris. Strate, School of Design. https://www.strate.education/gallery/news/vr-definition
+
+‌
+
 ‌
 
 ‌
