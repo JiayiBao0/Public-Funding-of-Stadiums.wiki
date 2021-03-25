@@ -27,3 +27,8 @@ Based on the average session time of 38 minutes of a VR user in the US, and a sh
 
 ## Specific VR experiences we want to highlight
 
+
+1) 360-degree exploration in almost all of our scenes - as this is commercially doable and allows the users freedom to explore, improving engagement.
+
+2) We are considering bringing in MR for users in Pittsburgh - For specific scenes, perhaps our storyline can be tagged to specific places and streets in Pittsburgh, and users have to head there to continue the story. As they hold their phone to the street, the characters are superimposed on their screen via AR, and the stories continue there instead. Scenes where this is possible includes the final one where Alex and Darnell walk down the streets chatting about sports and eventually discuss Darnell's problems. 
+
