@@ -21,6 +21,7 @@ In charge of advising city mayor to make decisions about public funding\
 Knows the consequences of the stadium construction and where the money for the construction is coming from
 
 # Storyboard
+[NOT IMPORTANT initial draft of scene descriptions](https://docs.google.com/document/d/1v4WNTC_CBm24lniqUkTFE0eJWFu7VYXM8jEVTdOPkKQ/edit)\
 [Storyboard](https://drive.google.com/file/d/1Ak40DKA63vkwq7gYGrPhPJXRCepgxrrO/view?usp=sharing)
 # Animation
 [From David's perspective](https://drive.google.com/file/d/13FW-wKDPmnrYKcyG0ueei3lwPC33LNBQ/view?usp=sharing)\
