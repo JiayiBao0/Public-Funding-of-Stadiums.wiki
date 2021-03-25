@@ -1,6 +1,4 @@
-## We wanted to include a page on our ideation process such that we could look back at it and see if there were ways to improve. This is not a very nicely edited page but I think it reflects the ideation process - rough around the edges, but essential, and there are definitely some worthwhile ideas in there! 
-
-## Here are our initial ideas for the story we could tell on the storyboard:
+## We wanted to include a page on our ideation process such that we could look back at it and see if there were ways to improve. This is not a very nicely edited page but I think it reflects the ideation process - rough around the edges, but essential, and there are definitely some worthwhile ideas in there! Here are our initial ideas for the story we could tell on the storyboard:
 
 ### 1) Yu Xuan
 Scene 1
@@ -119,4 +117,17 @@ After a year, this stadium is shut down. The door closes tightly, with no people
 
 Scene 9
 The owner of the stadium dismantles it and sell this land to other people in order to pay back the loan he borrows for building this stadium.
+
+
+
+
+## Here are rough sketches of our storyboard
+[Rough Sketches](https://docs.google.com/document/d/1TLotfbG7nWHeBuJqpwxXlOdeaR3re7dU4wamIzdIjRw/edit?usp=sharing)
+
+
+
+
+## 
+
+
 
