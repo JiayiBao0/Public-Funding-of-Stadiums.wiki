@@ -20,6 +20,14 @@ MasterAdminStrate. (2017, May 9). Strate Design School in Paris. Strate, School 
 
 What is an Immersive Experience And How Do You Create One? | CleverTap. (2020). CleverTap. https://clevertap.com/blog/immersive-experience/
 
+Jason Rossi More Articles April 30, 2. (2018, April 30). The 15 cities where taxpayer money paid for Billion-Dollar Stadiums. Retrieved March 25, 2021, from https://www.cheatsheet.com/culture/taxpayer-money-billion-dollar-stadiums.html/
+
+Voters OK stadium upgrades, reject rolling roof. (2006, April 5). Retrieved from https://www.bizjournals.com/kansascity/stories/2006/04/03/daily22.html
+
+The U.S. Government Printing Office (Ed.). (2007, October 10). Professional SPORTS Stadiums: Do they divert public funds from critical public infrastructure? Retrieved from https://www.govinfo.gov/content/pkg/CHRG-110hhrg51756/html/CHRG-110hhrg51756.htm
+
+LaBarre, S. (2019, March 06). It's time to fix America's CRUMBLING SCHOOLS. Retrieved from https://www.fastcompany.com/90315550/its-time-to-fix-americas-crumbling-schools
+
 ‌
 
 ‌
