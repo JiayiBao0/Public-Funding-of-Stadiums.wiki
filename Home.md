@@ -18,4 +18,4 @@ Group Members:
 2) Storyboard 1
 3) Storyboard 2
 4) Competitive Audit
-5) Ideation
+5) Ideation Process
