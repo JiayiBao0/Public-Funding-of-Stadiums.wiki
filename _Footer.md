@@ -18,6 +18,10 @@ VR/AR devices average session time U.S. 2018 | Statista. (2018). Statista; Stati
 
 MasterAdminStrate. (2017, May 9). Strate Design School in Paris. Strate, School of Design. https://www.strate.education/gallery/news/vr-definition
 
+What is an Immersive Experience And How Do You Create One? | CleverTap. (2020). CleverTap. https://clevertap.com/blog/immersive-experience/
+
+‌
+
 ‌
 
 ‌
