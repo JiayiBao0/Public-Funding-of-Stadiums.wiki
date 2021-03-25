@@ -1,10 +1,9 @@
-We wanted to include a page on our ideation process such that we could look back at it and see if there were ways to improve. This is not a very nicely edited page but I think it reflects the ideation process - rough around the edges, but essential, and there are definitely some worthwhile ideas in there! 
+## We wanted to include a page on our ideation process such that we could look back at it and see if there were ways to improve. This is not a very nicely edited page but I think it reflects the ideation process - rough around the edges, but essential, and there are definitely some worthwhile ideas in there! 
 
-Here are our initial ideas for the story we could tell on the storyboard:
+## Here are our initial ideas for the story we could tell on the storyboard:
 
-1) Yu Xuan
-
-`Scene 1
+### 1) Yu Xuan
+Scene 1
  
 Show man’s daily routine, brush teeth, eat breakfast, shabby room. (Shows the monotonous life)
  
@@ -34,16 +33,16 @@ During the dinner, the player talks shit and shows racism towards black people. 
  
 Scene 8
  
-He realized that it is time to let go of his past and start a new life, he moved far away from this city.`
+He realized that it is time to let go of his past and start a new life, he moved far away from this city.
 
 
 
 
 
-2) Jiayi
+### 2) Jiayi
 
 
-`A man (an 18-year-old young man who drop out of high school) is looking for a job for his own dream for the university and responsibility to take care his grandma
+A man (an 18-year-old young man who drop out of high school) is looking for a job for his own dream for the university and responsibility to take care his grandma
  
 He was employed for the program to construct the new stadium
  
@@ -71,11 +70,11 @@ He decided to come up with a proposal and then fight for the rights of these res
        - Have them sign his proposal
        - Submit the proposal
  
-Ending: the proposal was approved, the young man was elected as the senator (?) / sponsored by a rich man who really appreciate his proposal to go to the university`
+Ending: the proposal was approved, the young man was elected as the senator (?) / sponsored by a rich man who really appreciate his proposal to go to the university
 
-3) Hao Wei
+### 3) Hao Wei
 
-`(Politician: don't care, who make choice)
+(Politician: don't care, who make choice)
 First few scenes show gleaming stadium, gleaming new stadium, politican A shaking hands with sport's club owner, everything is great and happy
 Show the team doing well, winning games, loads of fans, etc etc
 Politician gaining a lot of support for this, everyone loves her, pride for her city going out super well
@@ -84,17 +83,17 @@ cut scenes in between showing the dumps of the city, public transport horrendous
  
 but we don't explain anything, why there is a link.
  
-all this escalates until we move to the street right next to the stadium. The politician's car broke down on her way to the stadium, has to walk through the streets, show the contrast between her gleaming high heels and the very bad public streets, until she reaches the stadium. then she looks back, we see how the two places are super close to each other, and cuts back to her looking at herself and sighing.`
+all this escalates until we move to the street right next to the stadium. The politician's car broke down on her way to the stadium, has to walk through the streets, show the contrast between her gleaming high heels and the very bad public streets, until she reaches the stadium. then she looks back, we see how the two places are super close to each other, and cuts back to her looking at herself and sighing.
 
-4) Peter
+### 4) Peter
 
 https://docs.google.com/document/d/1GYBPSaZJ07rArJ9e3T9SYSc5d0Mmyhs4GMJ9L_oiiRA/edit
 
 
 
-5) Teng Jing
+### 5) Teng Jing
 
-`Scene 1
+Scene 1
 A man lies on the sofa, spreading money over the people around him. Beauties around him, drinking wine, with shiny diamonds of his fingers
 
 Scene 2
@@ -120,7 +119,4 @@ After a year, this stadium is shut down. The door closes tightly, with no people
 
 Scene 9
 The owner of the stadium dismantles it and sell this land to other people in order to pay back the loan he borrows for building this stadium.
-
-
-`
 
