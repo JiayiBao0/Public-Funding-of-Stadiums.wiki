@@ -4,7 +4,7 @@ To ensure that our story is accessible to the majority of people - we wanted to 
 
 WebVR is this standard being developed by Google that allows for VR experiences to be viewed on web browsers and can be written in simple Javascript, making the technical skill required to develop our experience less intensive as well. 
 
-Hence, what the audience would need for our experience would simply be a VR headset, a web browser, and the clicking functionality found on most headsets. 
+Hence, what the audience would need for our experience would simply be a VR headset, a web browser, and the clicking functionality found on most headsets. The AR and geolocation tagging should use functions already ready on the user's phones. 
 
 ## Design Principles of Virtual Reality we considered
 
