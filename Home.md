@@ -1,7 +1,6 @@
 Welcome to our project! We will be discussing the role public funding plays in stadiums, please feel free to scroll through our pages on the right :)
 
 Group Members:
-`Fu Hao Wei`
 `Bao Jia Yi`
 `Wang Teng Jing`
 `Peter Jeon`
@@ -19,3 +18,8 @@ Group Members:
 3) Storyboard 2
 4) Competitive Audit
 5) Ideation Process
+
+## Pages created/edited during Staging Post 3
+1) Teamwork/Feedback Management
+2) Wireframe
+3) Prototype/Trailer
