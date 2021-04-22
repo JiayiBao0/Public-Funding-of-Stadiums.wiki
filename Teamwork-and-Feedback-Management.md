@@ -85,6 +85,19 @@ We will be firm in our dealings with each other, and consider each other as equa
 _How will you resolve conflicts in your team?_
 As is introduced in the first part, we are all friendly. Actually during these days, no conflict appears. Good listeners can get used to concluding each other’s opinions, while can also take the best and discard the worst.
 
+### Evaluation Criteria
+
+1. Evaluation of quality of completed work
+   - Amount of research
+   - Polishedness
+   - Effort
+
+2. Timeliness in work completion / contribution
+
+3. Collaboration and contribution
+
+
+
 ### Resources
 
 * Google drive or doc
