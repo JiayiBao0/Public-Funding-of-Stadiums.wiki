@@ -57,7 +57,7 @@ Jiayi will function as leader, and Peter will collaborate with her to delegate, 
 ### Deliverables and Deadlines
 
 _What major deliverables do you have to turn in as a team?_
-For staging post 2, our major deliverables would be the two storyboards including three different perspectives in the story, our reflection on how we improved for the feedback from staging post 1, and our team charter for this week.
+For staging post 3, our major deliverables are: wireframe, prototype, trailer, team charter updates, playtesting, and feedback document.
 
 _When are they due?_
 Everything is due on the final deadline, but how we organize our work will be illustrated on our Kanban board. 
@@ -96,9 +96,7 @@ Staging Post #3: https://canvas.cmu.edu/courses/20251/assignments/357688
 
 ## Feedback taken in from staging post 2
 
-[Feedback vs Responses](https://docs.google.com/document/d/1fMthWIr1dAkTD1JEGthnO0csmme_2kwXJPh7E9-dcJg/edit?usp=sharing)
 
-Following our rather disappointing yet valuable performance during our work towards Staging Post 2, we encountered many points of improvement across all aspects of the project.
 
 ### Feedback taken in from family and friends
 
