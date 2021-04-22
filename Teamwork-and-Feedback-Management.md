@@ -25,12 +25,6 @@ Hao Wei left the group by dropping the course. Our solution was simple: to divid
 
 To our disappointment, we are having a trend of underperformance since the start of the project. This definitely hit us harder after the results for our second staging post came out, as it was an assignment into which all our group members thought they were putting the best of their efforts. With this, the group members seemed to experience a "pandemic" (trust me, it was very contagious) of demotivation, to an extent that all of the team members at one point thought of dropping the course. We held meetings - one of which was perhaps the longest we ever had throughout the project - just to discuss what we should do about the course. To our surprise, this problem was resolved quite quickly - whether that be due to an upcoming deadline for staging post 3, our realization that dropping would be logistically impossible, or the motivational speakers deep inside our brains - and we collectively picked up the mentality of "we'll do our best with what we've got". This stuck with us for the rest of the project, and was a driver of our efforts throughout staging post 3.
 
-3. Content
-
-
-
-4. Collaboration
-
 ### Roles of Individual Members and Workflow
 
 Our method of choice for working together here was a Kanban board. This time, Peter created and put in the requirements/expectations/things we had to take into consideration, and during  our meetings, we allocated and distributed work. 
