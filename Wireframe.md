@@ -1,1 +1,8 @@
-yo this is our wireframe
+![wireframe 001](https://user-images.githubusercontent.com/79818744/115726890-69712c80-a383-11eb-9471-e81cbf3a9ea8.jpeg)
+![wireframe 002](https://user-images.githubusercontent.com/79818744/115726905-6d04b380-a383-11eb-9605-ab5111d5dc95.jpeg)
+![wireframe 003](https://user-images.githubusercontent.com/79818744/115726910-6ece7700-a383-11eb-996c-d2b30fb3fc65.jpeg)
+![wireframe 004](https://user-images.githubusercontent.com/79818744/115726912-6fffa400-a383-11eb-8a26-357c12c7246d.jpeg)
+![wireframe 005](https://user-images.githubusercontent.com/79818744/115726916-70983a80-a383-11eb-8721-0e8d974032d6.jpeg)
+![wireframe 006](https://user-images.githubusercontent.com/79818744/115726919-7130d100-a383-11eb-8f46-bec3191bc81d.jpeg)
+![wireframe 007](https://user-images.githubusercontent.com/79818744/115726921-71c96780-a383-11eb-9994-4bd1f849ab89.jpeg)
+![wireframe 008](https://user-images.githubusercontent.com/79818744/115726926-7261fe00-a383-11eb-8b0c-5ff59c100041.jpeg)
