@@ -88,9 +88,9 @@ As is introduced in the first part, we are all friendly. Actually during these d
 ### Evaluation Criteria
 
 1. Evaluation of quality of completed work
-   - Amount of research
-   - Polishedness
-   - Effort
+ - Amount of research
+ - Polishedness
+ - Effort
 
 2. Timeliness in work completion / contribution
 
