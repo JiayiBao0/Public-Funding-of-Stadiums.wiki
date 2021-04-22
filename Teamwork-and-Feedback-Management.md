@@ -1,29 +1,105 @@
-### Team Charter
+## Team Charter (Updated for Staging Post 3)
 
-[Our Team Charter](https://docs.google.com/document/d/1sBfCRxuKuIBysGvkrpKWjANOwWKzllKXRhFAN53r1iw/edit#) <br/><br/>
-Our Team Charter wasn't the best in staging post 1, but has been reflected to update how we now know the importance of teamwork and collaboration in this course. 
-<br/> 
+### Team Objective
+_What is your team’s agreed upon and discussed objective? _
+To learn more about each other’s cultures, get more insights about the issue of public funding in stadiums, and learn how culture affects this specific issue. Of course, we want to do our best and achieve an A in this course. 
 
-Also, rather than include the details of individual meetings and how much we accomplished in each meeting, I thought it would be more fruitful to drop a link to our main planning tool that we used during our various meetings for staging post 2 as a representation of the new work processes we implemented.
+### Individual Goals and Strengths
 
-https://github.com/JiayiBao0/Public-Funding-of-Stadiums/projects/1 <br/>
+| Name | Strengths | Goals for Project |
+| --- | --- | --- |
+| Tengjing Wang | Good at analyzing the relationship between economics and sports. I fall in love with this course. | I want to finish this assignment. I would like to learn more about this topic. |
+| Jiayi Bao | I am good at organizing teams, communicating with my members, and delegating tasks. | I am excited to learn more about the role of public funding in stadiums, and discover if it’s actually the right place for taxpayers to go. |
+| Yuxuan He | I am a good listener. | I want to learn more about the conflict within the scale of American culture. |
+| Peter Jeon | Looking at things from a strictly practical perspective | I want to learn to integrate some of the emotional aspects that come into play in the discussion of the conflict. |
+
+### Team Debrief from Staging Post 2
+
+Several challenges emerged as we attempted to identify some of the points of improvements following our disappointing performance in Staging Post 2: changes to group composition (a member dropped the course) and a general state of demotivation. Thankfully, though, all of our team's members shared the common belief that all these challenges could be overcome with our efforts. Here are some of the biggest problems that we were able to identify through analysis of feedback and our own reflections, and how we addressed them:
+
+1. Changes to group composition
+
+Hao Wei left the group by dropping the course. Our solution was simple: to divide up the work by 4, rather than 5. The implicit role as the leader that Hao Wei decided to take on was now transferred to Aubrey, who decided to allocate the work for staging post 3.
+
+2. Motivation
+
+To our disappointment, we are having a trend of underperformance since the start of the project. This definitely hit us harder after the results for our second staging post came out, as it was an assignment into which all our group members thought they were putting the best of their efforts. With this, the group members seemed to experience a "pandemic" (trust me, it was very contagious) of demotivation, to an extent that all of the team members at one point thought of dropping the course. We held meetings - one of which was perhaps the longest we ever had throughout the project - just to discuss what we should do about the course. To our surprise, this problem was resolved quite quickly - whether that be due to an upcoming deadline for staging post 3, our realization that dropping would be logistically impossible, or the motivational speakers deep inside our brains - and we collectively picked up the mentality of "we'll do our best with what we've got". This stuck with us for the rest of the project, and was a driver of our efforts throughout staging post 3.
+
+3. Content
 
 
 
-### Feedback taken in from staging post 1
+4. Collaboration
+
+### Roles of Individual Members and Workflow
+
+Our method of choice for working together here was a Kanban board. This time, Peter created and put in the requirements/expectations/things we had to take into consideration, and during  our meetings, we allocated and distributed work. 
+
+[Project Board](https://github.com/users/peterjeon12/projects/1)
+
+### Communication Norms
+
+_What standards are you setting for general team communication?_
+Everyone should participate in the meetings, while everyone should finish their own part before the meeting. They will be conducted in English.
+
+_By what means will you communicate with one another?_
+Through WeChat and Instagram. Peter lost access to WeChat after having his phone stolen, so all group members moved over to Instagram by the end of the staging post work.
+
+_What is the expected response time for communications?_
+In 24 hours, or as soon as possible. We’ve agreed that communication is extremely important in this module, and since we all want to put in our best, we will all communicate openly and transparently. 
+
+_Where will comments to other’s work/progress be made?_
+We will communicate by leaving notes on each other’s work on google docs and github, as well as schedule meetings and allocate time for commenting and feedback. Also, we employed the techniques of collaborative work the professors taught us in class - rather than dividing our work into many different individual parts, we split into smaller groups and worked on different parts closely together. 
+
+_Who will function as leader, and how is leadership determined?_
+Jiayi will function as leader, and Peter will collaborate with her to delegate, organize and issue work. Leadership was determined based on a consensus to see who was most inclined to do so. 
+
+### Deliverables and Deadlines
+
+_What major deliverables do you have to turn in as a team?_
+For staging post 2, our major deliverables would be the two storyboards including three different perspectives in the story, our reflection on how we improved for the feedback from staging post 1, and our team charter for this week.
+
+_When are they due?_
+Everything is due on the final deadline, but how we organize our work will be illustrated on our Kanban board. 
+
+_When will you meet as a team to accomplish these tasks?_
+Every three days we have a meeting to discuss these tasks.
+
+### Reporting Plan / Trouble-Shooting Guidelines
+
+_What are your expectations for attendance and timeliness to team meetings?_
+Everyone, once a week
+
+_How will you manage a team member not attending a meeting or coming late to a meeting?_
+We said that the most disengaged member will treat dinner when we all finally head to Pittsburgh. 
+
+_How will you manage late work?_
+We will all chime in with our chiding and condemnation of our team members :)
+
+_How will you ensure that poor quality work is not turned in by your team?_
+We will constantly work together, and turn in feedback to each other on what needs to be done regularly. 
+
+_How will you handle responding to a peer whose work you deem is poor quality?_
+We will be firm in our dealings with each other, and consider each other as equals with respect. 
+
+_How will you resolve conflicts in your team?_
+As is introduced in the first part, we are all friendly. Actually during these days, no conflict appears. Good listeners can get used to concluding each other’s opinions, while can also take the best and discard the worst.
+
+### Resources
+
+* Google drive or doc
+https://docs.google.com/document/d/1S1cQTgRyMeqfXHcVd9gtNW_OqQubsB9yhaWtLWnjNHc/edit?usp=sharing
+* Github
+https://github.com/JiayiBao0/Public-Funding-of-Stadiums/wiki
+* Canvas site
+Staging Post #3: https://canvas.cmu.edu/courses/20251/assignments/357688
+
+## Feedback taken in from staging post 2
 
 [Feedback vs Responses](https://docs.google.com/document/d/1fMthWIr1dAkTD1JEGthnO0csmme_2kwXJPh7E9-dcJg/edit?usp=sharing)
 
-Following our rather disappointing yet valuable performance during our work towards Staging Post 1, we encountered many points of improvement across all aspects of the project - including plotline development, delivery, and collaboration - and made changes accordingly.
+Following our rather disappointing yet valuable performance during our work towards Staging Post 2, we encountered many points of improvement across all aspects of the project.
 
 ### Feedback taken in from family and friends
-We're thinking through and discussing whether we should employ/use some of their feedback in our work. As some of the feedback seems to be a misunderstanding of our story rather than for our story itself. We're analyzing whether this is due to language proficiency differences, and how do we be clearer with the story for people of different cultures?
 
-From CMU students:
-
-"I think you guys can strengthen the conflicts. You can point out at scene 5 and 6 that Darnell can actually apply for the college exclusive financial aid, but perhaps since a lot of people require aid, Darnell has been applying for this for 2 years, he still can’t get the money, since the government’s budget is used on building stadiums."
-
-For Students from other Universities:
-"Is it too weird for Alex to realize how bad the public facilities are only after a car accident? I mean doesn’t she experience this environment in her daily life? I think you can change this part a little bit. Like saying that Alex makes a visit to Darnell’s neighborhood. After that, she realizes what miserable life people with lower socioeconomic status are experiencing."
-
-
+We invite a third perspective when encountered problems. For example, we cannot come up with an agreement on which method works better, so we asked a person from another group to see which way is more straightforward to him. The reason for this to work is that a third perspective is often subjective due to the fact that he or she is not involved in the planning process. A more direct feeling or understanding could be perceived by the third person in this way.
