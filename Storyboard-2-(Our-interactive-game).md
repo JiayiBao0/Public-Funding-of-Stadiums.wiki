@@ -23,6 +23,9 @@ Knows the consequences of the stadium construction and where the money for the c
 # Storyboard
 [NOT IMPORTANT initial draft of scene descriptions](https://docs.google.com/document/d/1v4WNTC_CBm24lniqUkTFE0eJWFu7VYXM8jEVTdOPkKQ/edit)\
 [Storyboard](https://drive.google.com/file/d/1Ak40DKA63vkwq7gYGrPhPJXRCepgxrrO/view?usp=sharing)
+
+![](https://github.com/JiayiBao0/Public-Funding-of-Stadiums/blob/main/Storyboard%202.0.pdf)
+
 # Animation
 [From David's perspective](https://drive.google.com/file/d/13FW-wKDPmnrYKcyG0ueei3lwPC33LNBQ/view?usp=sharing)\
 [From Jacob's perspective](https://drive.google.com/file/d/1EtoCcnGiJzvG48WAw8dhBZpB1dBT8aD8/view?usp=sharing)\
