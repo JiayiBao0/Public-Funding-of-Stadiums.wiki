@@ -1,3 +1,27 @@
-**Our Project Audience:** <br/>
-`Since our project aims to express the story from three different perspectives: the poor citizen, the rich sports team owner, and the politicians. Our target audience is also among these people. We aim to create empathies between the three different stakeholders in order to resolve the conflicted thoughts and actions between them. Therefore, our target audience would be politicians, sports team owners, sports fanatics, and anyone who is being whether emotionally, monetarily, politically, ethically affected by the public funding stadiums.`
+### Home
+#### [Home page](https://github.com/JiayiBao0/Public-Funding-of-Stadiums/wiki)
+____________________
+### Story Development
+#### [Story Development](https://github.com/JiayiBao0/Public-Funding-of-Stadiums/wiki/Story-Development)
+***
+### Mockups
+#### [Prototype](https://github.com/JiayiBao0/Public-Funding-of-Stadiums/wiki/Prototype)
+#### [Wireframe](https://github.com/JiayiBao0/Public-Funding-of-Stadiums/wiki/Wireframe)
+***
+### Experience Statement
+#### [Experience Statement](https://github.com/JiayiBao0/Public-Funding-of-Stadiums/wiki/Experience-Statement)
+***
+### Team Biography
+#### [Team Biography](https://github.com/JiayiBao0/Public-Funding-of-Stadiums/wiki/Team-Biography)
+***
+### Feedback
+#### [Feedback](https://github.com/JiayiBao0/Public-Funding-of-Stadiums/wiki/Feedback)
+***
+### Collaboration
+#### [Team Charter](https://github.com/JiayiBao0/Public-Funding-of-Stadiums/wiki/Team-Charter)
+***
+### Archive
+#### [Staging Post 1]()
+#### [Staging Post 2]()
+#### [Staging Post 3]()
 
