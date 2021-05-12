@@ -5,6 +5,7 @@ ____________________
 #### [Story Development](https://github.com/JiayiBao0/Public-Funding-of-Stadiums/wiki/Story-Development)
 ***
 ### Mockups
+#### [Storyboard](https://github.com/JiayiBao0/Public-Funding-of-Stadiums/wiki/Storyboard)
 #### [Prototype](https://github.com/JiayiBao0/Public-Funding-of-Stadiums/wiki/Prototype)
 #### [Wireframe](https://github.com/JiayiBao0/Public-Funding-of-Stadiums/wiki/Wireframe)
 ***
