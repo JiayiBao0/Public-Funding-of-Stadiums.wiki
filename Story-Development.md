@@ -1,12 +1,29 @@
 # Test Results and Audience Feedback
-We invite a group of people to experience our interactive game. There are 12 people in total. Five of them choose David’s storyline, three of them choose Jacob’s line, while the remaining four choose Alexis’s line. 
-Feedback:
-All of them express satisfaction to our game. We record one of their reaction, as is presented in the trailer part. After the recording, we invite him to have an interview about his feelings to this game. In the interview, Mr. Wang said ”This is the most interesting VR game I have ever played. The characteristics for David is very detailed and clear. I felt really sad for the ending for him. The government should have funded the money to improve the life quality of ordinary people. But I don’t think things like this will really happen in the real world. This is too miserable! The government must have figured out some solutions to help people like David.”
-What’s more, another person accepts our interview claims that he doesn’t like the ending, since it is too miserable. He suggests us that the ending should be happier. And more flexibility could be added.
-With the feedback from him, we add more options for Jacob’s line. With more options, players will have more opportunities to choose the option which best fits their expectation. What’s more, we adjust some of the characteristics for Jacob and Alexis, making them more vivid, just like that of David.
-However, we didn’t take the second suggestion into consideration. Since we believe that the three characters we create are all ordinary people. They don’t have the chance and the ability to change big things. We also want to make people realize that nowadays society exists problem like this. Government has too much power over the ordinary people. So if changes want to be made, we need to seek help from mayors, managers, or businessmen. For the flexibility, we have already created three storylines.
+We invited a group of people to experience our interactive game. There were seven people in total. When they played our game for the first time, three of them chose David’s storyline, two of them chose Jacob’s line, while the remaining two chose Alexis’s line. 
+
+## Playtesting and Interviews:
+
+Five of them expressed satisfaction to our game. As an example, we recorded one of their reaction, as is presented in the trailer part. Mr.Wang is a 30-year-old sports fan who used to never care about how stadiums were constructed. After the recording, we invited him to have an interview about his feelings to this game. In the interview, Mr. Wang said "this is a really interesting VR game. The characteristics for David is very detailed and clear. I felt really sad for the ending for him. The government should have funded the money to improve the life quality of ordinary people. But I don’t think things like this will really happen in the real world. This is too miserable! The government must have figured out some solutions to help people like David.” Based on his reaction, we can convince ourselves that our VR experience gains initial success, since we at least raised the audience's awareness of the issue related to public funding of stadiums.
+
+Different from Mr.Wang's reaction, Katherine (19 years old, really interested in VR experiences) accepted our interview and claimed that she didn’t like the ending, since it was too miserable. She suggested us that more flexibility could be added to the ending.
+However, we didn’t take this suggestion for our final version of storyboard. Although our story fails to convey a sense of triumph for the players, the story reflects the reality where government has too much power over the ordinary people. So if changes want to be made, we need to seek help from mayors, managers, or businessmen with higher level of influence.
+
+Another suggestion we got from Astrid (18 years old, interested in VR experiences and pretty good at storytelling) is that the options left for Jacob and Alexis do not make sense in real world. For Jacob, he can only choose to do the presentation well to get the support from the government or mess it up intentionally. For Alexis, he knows his colleagues are gone for a meeting in Jacob’s office to listen to the presentation, but he also knows that he can buy some time by coming up with an excuse to postpone the meeting, so the options left for him are only postponing the meeting or not. We realized that only two choices for each character were not realistic, so we decided to add more options for both Jacob’s and Alexis' storylines by letting them have another option to have a discussion with their leaders to try to figure out an alternative solution.
 
 # Personas
+![](https://github.com/JiayiBao0/Public-Funding-of-Stadiums/blob/main/Picture1.png)
+
+For Andrea, she used to care a little about sports and valued the health of students a lot. By experiencing our story, we expect that she will start caring more about construction of public stadiums and take actions to defend for public schools’ renovation by seeing how children from low-income families study in shabby old schools whose funds for renovation are removed for stadium construction. This scene will emotionally appeal to Andrea, and since Andrea will step into the shabby school in the real world by VR, she will be convinced that this story is authentic.
+
+![](https://github.com/JiayiBao0/Public-Funding-of-Stadiums/blob/main/Picture2.png)
+
+For Matthew who hardly ever cared about other, our story provides a chance for him to engage in other people’s lives and see how things that are definitely beneficial to him (construction or renovation of stadiums) are actually detrimental to others. He can become a part of low-income families and experience struggles coming from the decision of publicly funding a stadium. With depressed conversation with family members in the VR experience, we expect that he will then take advantage of his influence as a famous athlete to appeal to more people for putting public funds into right place. The reason that he is important is though the experience, we want people to formulate some sort of empathy. Whether is completely change a cold-hearted person or let people feel touched for one second is the key goal towards this participant.
+
+![](https://github.com/JiayiBao0/Public-Funding-of-Stadiums/blob/main/Picture3.png)
+![](https://github.com/JiayiBao0/Public-Funding-of-Stadiums/blob/main/Picture4.png)
+
+For Anderson and Peter, who are both lawyers, our story should be authentic and logical enough to appeal to them for taking actions. By looking at a detailed newspaper and having a real conversation with the mayor, they will be convinced that things they’re experiencing as a story are extracted from real world.
+
 
 # Goals
 Our target audience in constructing the project were individuals in their teens to 20s or 30s - the age group that are likely to take interest in and actively participate in VR experiences - who demonstrate a fairly conservative view in political issues.
