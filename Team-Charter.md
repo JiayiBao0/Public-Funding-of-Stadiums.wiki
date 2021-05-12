@@ -14,7 +14,7 @@ To learn more about each other’s cultures, get more insights about the issue o
 
 ### Team Debrief from Staging Post 3
 
-## What went well? (keep doing)
+#### What went well? (keep doing)
 
 Where is there agreement on what went better than the first two staging posts? 
 We renew the criteria of punishment, and everyone will be forced to finish his or her own part on time.
@@ -35,7 +35,7 @@ As is mentioned above, the most important part is the criteria of punishment. Wi
 How can the team charter be used positively in the team’s approach to staging post #4? 
 We should keep it as it is, then add some parts regarding progress checks, starting times, and cross checks after completion to ensure the quality of work.
 
-## What didn’t go well? (stop doing)
+#### What didn’t go well? (stop doing)
 
 Where is there agreement on what the biggest roadblocks came from?
 Timing. It’s the biggest problem. We always start too late.
@@ -56,7 +56,7 @@ What revision to the team charter needs to occur to resolve this issue for stagi
 What will the team do differently for staging post #4 to address what didn’t go well? 
 We would make the feedbacks and put is somewhere available for us to reflect on.
  
-## What will you take to staging post #4? (learn)
+#### What will you take to staging post #4? (learn)
 
 When did your team feel most productive and happy?
 We distributed the work based on each one’s strengths and made him/her the leader of that part of work, which makes the whole group more productive and happier.
