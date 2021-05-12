@@ -79,15 +79,15 @@ As is introduced in the first part, we are all friendly. Actually during these d
 
 ### Evaluation Criteria
 
-1. Participation
+1. Participation ( Class attendance, extra meetings attendance )
 
-2. Work Quality
+2. Work Quality ( the quality of work submitted, the quality of peer reviewing )
 
-3. Communication
+3. Communication ( the effectiveness of conveying ideas, the activeness during meetings )
 
-4. Presenting Skill
+4. Presenting Skill ( The ability to convey clear ideas, the effort into practicing presentation )
 
-5. Work timeliness
+5. Work timeliness ( Submitting all works on time)
 
 
 
