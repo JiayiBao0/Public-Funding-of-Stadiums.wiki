@@ -1,8 +1,6 @@
-|Feedback|Improvements|
-
+| Feedback | Improvements |
 | --- | --- |
-
-| It is unclear whether you have incorporated much of the feedback on the content of your project, for example as relates to the complexity of funding for stadiums. But your characters show some development. | We incorporate this in SP4 by listing down all the feedback from SP3 and making a two column form in order for us to better handle with all the feedbacks.  |
+| It is unclear whether you have incorporated much of the feedback on the content of your project, for example as relates to the complexity of funding for stadiums. But your characters show some development. | We incorporate this in SP4 by listing down all the feedback from SP3 and making a two column form in order for us to better handle with all the feedbacks. |
 
 | it is clear why David is against the stadium but it is unclear what the others' positions are; it seems as though they are just doing their job and just along for the ride. | We have incorporate this through making the other perspectives more detailed. For example, David's friends Alexis has to act against his friends' or sometimes even their own interests |
 
