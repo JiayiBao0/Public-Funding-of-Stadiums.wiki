@@ -1,5 +1,5 @@
 ### Home
-#### [Home page](https://github.com/JiayiBao0/Public-Funding-of-Stadiums/wiki)
+#### [Home page](https://github.com/JiayiBao0/Public-Funding-of-Stadiums/wiki/Our-Sports:-Why-Can't-I-Be-A-Fan%3F)
 ____________________
 ### Story Development
 #### [Story Development](https://github.com/JiayiBao0/Public-Funding-of-Stadiums/wiki/Story-Development)
