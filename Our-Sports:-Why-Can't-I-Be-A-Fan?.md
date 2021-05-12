@@ -8,7 +8,7 @@ Group Members:
 
 [![](https://github.com/JiayiBao0/Public-Funding-of-Stadiums/blob/main/Screen%20Shot%202021-05-12%20at%205.06.35%20PM.png)](https://drive.google.com/file/d/19PDZV36VfgZWnRTunBPoXDlVgAnSI-1C/view)
 
-[Trailer](https://drive.google.com/file/d/19PDZV36VfgZWnRTunBPoXDlVgAnSI-1C/view)
+Link: https://drive.google.com/file/d/19PDZV36VfgZWnRTunBPoXDlVgAnSI-1C/view
 
 ## Pages created during Staging Post 1
 1) Teamwork
