@@ -7,7 +7,7 @@ To learn more about each other’s cultures, get more insights about the issue o
 | --- | --- | --- |
 | Tengjing Wang | Good at analyzing the relationship between economics and sports. | I want to finish this assignment. I would like to learn more about this topic. |
 | Jiayi Bao | Good at organizing teams and video editing. | I am excited to learn more about the role of public funding in stadiums, and discover if it’s actually the right place for taxpayers to go. |
-| Yuxuan He | I am a good listener and communicator. | I want to learn more about the conflict within the scale of American culture. |
+| Yuxuan He | A good listener and communicator. | I want to learn more about the conflict within the scale of American culture. |
 | Peter Jeon | Looking at things from a strictly practical perspective. | I want to learn to integrate some of the emotional aspects that come into play in the discussion of the conflict. |
 
 
