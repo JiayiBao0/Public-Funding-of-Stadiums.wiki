@@ -5,10 +5,10 @@ To learn more about each other’s cultures, get more insights about the issue o
 
 | Name | Strengths | Goals for Project |
 | --- | --- | --- |
-| Tengjing Wang | Good at analyzing the relationship between economics and sports. I fall in love with this course. | I want to finish this assignment. I would like to learn more about this topic. |
-| Jiayi Bao | I am good at organizing teams, communicating with my members, and delegating tasks. | I am excited to learn more about the role of public funding in stadiums, and discover if it’s actually the right place for taxpayers to go. |
-| Yuxuan He | I am a good listener. | I want to learn more about the conflict within the scale of American culture. |
-| Peter Jeon | Looking at things from a strictly practical perspective | I want to learn to integrate some of the emotional aspects that come into play in the discussion of the conflict. |
+| Tengjing Wang | Good at analyzing the relationship between economics and sports. | I want to finish this assignment. I would like to learn more about this topic. |
+| Jiayi Bao | Good at organizing teams and video editing. | I am excited to learn more about the role of public funding in stadiums, and discover if it’s actually the right place for taxpayers to go. |
+| Yuxuan He | I am a good listener and communicator. | I want to learn more about the conflict within the scale of American culture. |
+| Peter Jeon | Looking at things from a strictly practical perspective. | I want to learn to integrate some of the emotional aspects that come into play in the discussion of the conflict. |
 
 
 ### Team Debrief from Staging Post 3
@@ -31,9 +31,9 @@ To learn more about each other’s cultures, get more insights about the issue o
 
 
 ### Roles of Individual Members and Workflow
-Our method of choice for working together here was a Kanban board. This time, Peter created and put in the requirements/expectations/things we had to take into consideration, and during  our meetings, we allocated and distributed work. 
+This time, we plan to stick to the checklist that we collaboratively created.
 
-[Project Board](https://github.com/users/peterjeon12/projects/1)
+[Checklist for sp4](https://docs.google.com/document/d/16v-TXS-zhWVkk9aW0HmTJVpOt5tFCrx8e6ySBGSL7jw/edit#heading=h.l8qxxsgzx1dr)
 
 ### Communication Norms
 
@@ -55,7 +55,7 @@ Jiayi will function as leader, and Peter will collaborate with her to delegate, 
 ### Deliverables and Deadlines
 
 _What major deliverables do you have to turn in as a team?_
-For staging post 3, our major deliverables are: wireframe, prototype, trailer, team charter updates, playtesting, and feedback document.
+For staging post 4, our major deliverables are: revised wireframe, revised prototype, updated trailer, updated team charter, updated playtesting, experience statement, feedback document, team biography, and final presentation.
 
 _When are they due?_
 Everything is due on the final deadline, but how we organize our work will be illustrated on our Kanban board. 
@@ -99,9 +99,7 @@ As is introduced in the first part, we are all friendly. Actually during these d
 
 ### Resources
 
-* Google drive or doc
-https://docs.google.com/document/d/1S1cQTgRyMeqfXHcVd9gtNW_OqQubsB9yhaWtLWnjNHc/edit?usp=sharing
 * Github
 https://github.com/JiayiBao0/Public-Funding-of-Stadiums/wiki
 * Canvas site
-Staging Post #3: https://canvas.cmu.edu/courses/20251/assignments/357688
+Staging Post #4: https://canvas.cmu.edu/courses/20251/assignments/362441?module_item_id=4779236
