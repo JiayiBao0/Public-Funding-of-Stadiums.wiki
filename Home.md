@@ -1,10 +1,10 @@
 Welcome to our project! We will be discussing the role public funding plays in stadiums, please feel free to scroll through our pages on the right :)
 
 Group Members:
-`Bao Jia Yi`
-`Wang Teng Jing`
+`Jiayi Bao`
+`Tengjing Wang`
 `Peter Jeon`
-`He Yu Xuan` <br/>
+`Yuxuan He` <br/>
 
 ## Pages created during Staging Post 1
 1) Teamwork
