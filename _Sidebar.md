@@ -21,7 +21,7 @@ ____________________
 #### [Team Charter](https://github.com/JiayiBao0/Public-Funding-of-Stadiums/wiki/Team-Charter)
 ***
 ### Archive
-#### [Staging Post 1]()
-#### [Staging Post 2]()
-#### [Staging Post 3]()
+#### [Staging Post 1](https://github.com/JiayiBao0/Public-Funding-of-Stadiums/wiki/Staging-Post-%231)
+#### [Staging Post 2](https://github.com/JiayiBao0/Public-Funding-of-Stadiums/wiki/Staging-Post-%232)
+#### [Staging Post 3](https://github.com/JiayiBao0/Public-Funding-of-Stadiums/wiki/Staging-Post-%233)
 
