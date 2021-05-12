@@ -6,3 +6,30 @@
 ![wireframe 006](https://user-images.githubusercontent.com/79818744/115726919-7130d100-a383-11eb-8f46-bec3191bc81d.jpeg)
 ![wireframe 007](https://user-images.githubusercontent.com/79818744/115726921-71c96780-a383-11eb-9994-4bd1f849ab89.jpeg)
 ![wireframe 008](https://user-images.githubusercontent.com/79818744/115726926-7261fe00-a383-11eb-8b0c-5ff59c100041.jpeg)
+
+**CHANGES TO WIREFRAME**
+(Staging Post 4)
+
+_After Scene 3.2_
+Jacob is now given three choices:
+A. Try your best in the presentation
+B. Intentionally bomb the presentation
+C. Have a private chat with the supervisor (NEW)
+
+Choice C leads to scene 3.2.2 (found in storyboard)
+
+[Loading Screen]
+
+Progress through with scene 4.
+
+_After Scene 3.3_
+Alexis is now given three choices:
+A. Let the presentation happen as it is
+B. Call back colleagues to postpone meeting
+C. Have a private chat with the mayor (NEW)
+
+Choice C leads to scene 3.3.2 (found in storyboard)
+
+[Loading Screen]
+
+Progress through with scene 4.
